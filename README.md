@@ -1,6 +1,6 @@
 # LightMSVC-x64
 
-A stripped-down, ultra-lightweight distribution of the official Microsoft MSVC x64 compiler tools. Perfect for most low-level x86_64 linking / C, UEFI development, and win32 programming ***without the ginormous Visual Studio 40GB+ bloatware.***
+A stripped-down, ultra-lightweight distribution of the Microsoft MSVC x64 compiler tools. Perfect for most low-level x86_64 linking / C, UEFI development, and win32 programming ***without the ginormous Visual Studio 40GB+ bloatware.***
 
 ## Contents
 * `ml64.exe` - Microsoft Macro Assembler
